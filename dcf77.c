@@ -389,7 +389,7 @@ int main(int argc, char ** argv){
   struct timeval tv_last;
   struct timeval tv_dbg;
 
-  char c;
+  int  c;
   int  i;
   long  fps_time_us;
   float fps;
